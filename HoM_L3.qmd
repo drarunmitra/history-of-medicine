@@ -14,18 +14,13 @@ format:
 
 ## Where we left off {.smaller}
 
-::: {.columns}
-::: {.column width="55%"}
 **Lecture 2** ended with new ways of knowing: dissection, experiment, the microscope, and counting (Graunt's Bills of Mortality).
 
 **Today:** what happened when those methods were turned on **whole populations**, in the crowded industrial cities of the 1800s.
 
 **This is where public health begins:** count, compare, then act, sometimes before the cause is known.
-:::
-::: {.column width="45%"}
-![](images/timeline_L0.svg){width="100%"}
-:::
-:::
+
+![](images/timeline_L0.svg){fig-align="center" width="100%"}
 
 ## Learning objectives
 
@@ -147,7 +142,7 @@ Image: William Heath, Wellcome V0011218 (public domain). Source: Wikipedia, Edwi
 - **Permissive:** a town could set up a local board if one-tenth of ratepayers petitioned, or be forced if its death rate was high
 - The Board was abolished in 1858. Chadwick himself was pushed out in 1854
 
-![](images/L3_new/father_thames_punch_1858.jpg){fig-align="center" height="230"}
+![Punch, "Father Thames introducing his offspring to the fair city of London" (1858)](images/L3_new/father_thames_punch_1858.jpg){fig-align="center" height="300"}
 
 ::: aside
 Sources: Wikipedia, Public Health Act 1848 (secondary). Image: Punch 1858, "Father Thames" (public domain).
@@ -246,7 +241,7 @@ Image: John Snow, 1855 (public domain). Source: Snow 1855; Frerichs, UCLA Snow s
 
 :::: {.columns}
 ::: {.column width="45%"}
-![Soho map showing the workhouse and brewery](images/L3_new/soho_cholera_deaths_map_wellcome.jpg){height="360"}
+![Soho map, 1854: workhouse, Broad Street pump and brewery](images/L3_new/soho_map_crop.jpg){height="400"}
 :::
 ::: {.column width="55%"}
 - **Poland Street workhouse:** surrounded by deaths, but only 5 of 535 inmates died. It had its own well
@@ -287,7 +282,7 @@ Source: Snow 1855 (primary).
 Source: Snow 1855, Table IX. Over the first four weeks the ratio was 71 vs 5 (14 times); say which period you quote.
 :::
 
-## Did removing the pump handle end the outbreak?
+## Did removing the pump handle end the outbreak? {.smaller}
 
 | Date (1854) | New attacks |
 |---|---|
@@ -558,7 +553,7 @@ c) the first smallpox vaccine
 
 d) the Public Health Act 1848
 
-## Quiz answers
+## Quiz answers {.smaller}
 
 1. **b** sanitary reform
 2. **b** vital statistics

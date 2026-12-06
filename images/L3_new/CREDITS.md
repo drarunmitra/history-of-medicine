@@ -29,3 +29,5 @@ Not found with a clear licence, so not included: Farr's cholera-elevation chart,
 - `chadwick_portrait.jpg`: Commons lists the source as a heritage-site timeline image; the photograph is 19th century, but the photographer is not named.
 - `shattuck_portrait.jpg`: Commons attributes the page to a book digitised by the Internet Archive; the portrait's maker is not named.
 - Each file was viewed once to confirm that the content matches the description above (Chadwick title page, Farr table, Snow/Soho map, Doré engraving, Farr and Chadwick portraits).
+
+- `soho_map_crop.jpg`: crop of `soho_cholera_deaths_map_wellcome.jpg` (Wellcome Collection L0003055, CC BY 4.0), contrast adjusted, used on the "Two odd-one-out groups" slide. Changes made 6 Dec 2026.

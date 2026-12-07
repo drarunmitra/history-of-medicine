@@ -1,6 +1,6 @@
 ---
-title: "History of Medicine"
-subtitle: "Lecture 3: The birth of public health"
+title: "History of Medicine: Lecture 3"
+subtitle: "The birth of public health and epidemiology"
 author: "Dr. Arun Mitra<br>Department of Community Medicine"
 date: today
 format:
@@ -12,24 +12,30 @@ format:
     footer: "History of Medicine L3 | Community Medicine"
 ---
 
-## Where we left off {.smaller}
+## Recap {.smaller}
+
+**Lecture 1** discussed origins of civilisations and births of health ideologies.
 
 **Lecture 2** ended with new ways of knowing: dissection, experiment, the microscope, and counting (Graunt's Bills of Mortality).
 
-**Today:** what happened when those methods were turned on **whole populations**, in the crowded industrial cities of the 1800s.
+**Today:** what happened when those methods were turned on **whole populations**, in the crowded industrial cities of the 1800s. Then a faster tour of the twentieth century, with India in view.
 
-**This is where public health begins:** count, compare, then act, sometimes before the cause is known.
 
 ![](images/timeline_L0.svg){fig-align="center" width="100%"}
 
-## Learning objectives
+::: notes
+Timing for the whole lecture (50 to 55 min): A open 3 min. B cities and the sanitary idea 9. C birth of epidemiology 14. D theory catches up 8. E twentieth century to now, with India, 10 (about 18%). F close 3.
+:::
+
+## Learning objectives {.smaller}
 
 By the end of this lecture you should be able to:
 
 1. Explain how the industrial revolution changed patterns of disease and drove sanitary reform
-2. Describe the roles of Chadwick, Farr, Snow and Shattuck in founding public health
+2. Describe the roles of Chadwick, Farr, Snow and Shattuck in founding public health and epidemiology
 3. Explain John Snow's Broad Street investigation as an example of the epidemiological method
-4. Place germ theory and later landmarks (smallpox eradication, Bhore Committee, Alma-Ata) on the timeline
+4. Explain how germ theory and practice (Semmelweis, Lister, Nightingale, Ross) fit with population action
+5. Place the main twentieth-century milestones on the timeline, with Indian examples: Bhore, smallpox, polio, Ayushman Bharat, COVID-19
 
 ## Today on the timeline
 
@@ -43,8 +49,8 @@ The coloured phase is today: about 1700 to the present.
 
 ![](images/L3_new/dore_london_pilgrimage_06.jpg){fig-align="center" height="330"}
 
-::: {.callout-tip appearance="simple"}
-London, 1872. Where in a city like this would you least want to live in 1840, and why?
+:::{.fragment}
+London, 1872.
 :::
 
 ::: aside
@@ -55,28 +61,23 @@ Image: Doré and Pannemaker, 1872 (public domain). Yale Center for British Art.
 
 ![](images/IndustrialRevolution.png){fig-align="center" height="420"}
 
-::: aside
-Diagram: from seminar deck.
-:::
+
 
 ## Cities without sewers {.smaller}
 
-:::: {.columns}
-::: {.column width="50%"}
+
 ![Punch, "A Court for King Cholera" (1852)](images/industrial_revolution1.png){height="330"}
-:::
-::: {.column width="50%"}
+
+
+## Cities without sewers {.smaller}
+
 ![Cruikshank, "London going out of town" (1829)](images/industrial_revolution2.png){height="330"}
-:::
-::::
 
-Crowding, no sewers, shared wells. Cholera, typhoid and tuberculosis followed.
 
-::: aside
-Images: from seminar deck (public domain works; scan sources to be confirmed).
-:::
 
-## Chadwick's table: average age at death, 1842 {.smaller}
+## Chadwick's table {.smaller}
+
+Average age at death, 1842
 
 | Place | Gentry | Labourers |
 |---|---|---|
@@ -90,9 +91,6 @@ Images: from seminar deck (public domain works; scan sources to be confirmed).
 Which is worse: a Liverpool gentleman or a Rutland labourer? The Rutland labourer (38) outlived the Liverpool gentleman (35). **Where you lived mattered as much as who you were.**
 :::
 
-::: {.callout-warning appearance="simple"}
-This is *average age at death*, not life expectancy. It depends on how many young people live in the town. Farr pointed this out almost at once.
-:::
 
 ::: aside
 Source: Hanley 2002, Med Hist. Manchester labourers appear as 17 in one table and 15 in another.
@@ -115,7 +113,7 @@ Source: Hanley 2002, Med Hist. Manchester labourers appear as 17 in one table an
 ::::
 
 ::: aside
-Sources: Hanley 2002; Wellcome Collection L0008334 (CC BY 4.0); portrait: seminar deck.
+Sources: Hanley 2002; Wellcome Collection L0008334 (CC BY 4.0).
 :::
 
 ## The sanitary idea {.smaller}
@@ -133,29 +131,61 @@ Sources: Hanley 2002; Wellcome Collection L0008334 (CC BY 4.0); portrait: semina
 ::::
 
 ::: aside
-Image: William Heath, Wellcome V0011218 (public domain). Source: Wikipedia, Edwin Chadwick (secondary).
+Image: William Heath, Wellcome V0011218 (public domain).
 :::
 
 ## The Public Health Act 1848 {.smaller}
 
+:::: {.columns}
+::: {.column width="55%"}
 - Royal assent **31 August 1848**. Created a General Board of Health
 - **Permissive:** a town could set up a local board if one-tenth of ratepayers petitioned, or be forced if its death rate was high
 - The Board was abolished in 1858. Chadwick himself was pushed out in 1854
-
-![Punch, "Father Thames introducing his offspring to the fair city of London" (1858)](images/L3_new/father_thames_punch_1858.jpg){fig-align="center" height="300"}
+- Public health always meets politics: engineers, water companies and opponents of central control. **Who pays, and who decides?**
+:::
+::: {.column width="45%"}
+![Punch, "Father Thames" (1858)](images/L3_new/father_thames_punch_1858.jpg){height="360"}
+:::
+::::
 
 ::: aside
-Sources: Wikipedia, Public Health Act 1848 (secondary). Image: Punch 1858, "Father Thames" (public domain).
+Sources: Wikipedia, Public Health Act 1848 (secondary). Image: Punch 1858 (public domain).
 :::
 
-## Public health always meets politics
+## What is epidemiology? {.smaller}
+
+> "The study of the distribution and determinants of health-related states or events in specified populations, and the application of this study to the control of health problems."
+
+*Last, Dictionary of Epidemiology, 4th ed., 2001*
+
+- **Count** who is ill, where and when. **Compare** groups. **Act**, then check
+- The method grew in the 1830s to 1850s, before germs were known
+- Four people in this lecture: **Louis** (compare), **Farr** (count), **Snow** (compare and act), **Nightingale** (show)
+
+::: notes
+Part C, about 14 min. Do not claim a single "father of epidemiology".
+:::
+
+## Before Snow: numbers and natural experiments {.smaller}
+
+:::: {.columns}
+::: {.column width="68%"}
+- **Pierre Louis, Paris (1835 book).** Compared patients with pneumonia by **when** they were bled, in 77 patients. Early bleeding did not help. Not a randomised trial, but a step to counting outcomes
+- **Peter Panum, Faroe Islands, 1846.** Measles came to an isolated population. The rash appeared about 13 to 14 days after exposure. The 98 older people who had measles in 1781 stayed well
+- **Epidemiological Society of London, 1850.** Snow was a founding member
 
 ::: {.callout-note appearance="simple"}
-The sanitary reformers faced engineers, water companies and people who opposed central control. Many of these arguments are still alive today.
+Idea: use counts and comparison, not authority. Graunt did it in 1662 (Lecture 2). These men did it for disease.
 :::
+:::
+::: {.column width="32%"}
+![P.C.A. Louis](images/L3_new/louis_portrait.jpg){height="330"}
+:::
+::::
 
-Question for the class: **who pays, and who decides?**
-
+::: aside
+Sources: James Lind Library; Panum 1847. Portrait: Wellcome M0009104 (CC BY 4.0).
+:::
 
 ## William Farr {.smaller}
 
@@ -164,44 +194,29 @@ Question for the class: **who pays, and who decides?**
 ![](images/William_Farr.jpg){height="340"}
 :::
 ::: {.column width="65%"}
-- Compiler of Abstracts at the General Register Office, from 1839 or 1840
+- Joined the General Register Office in the late 1830s. **Compiler of Abstracts from 1839**
 - Built the national system of death registration and a disease classification
 - Ran the numbers on cholera in 1848 to 1849 (published 1852)
 :::
 ::::
 
 ::: aside
-Sources: Eyler 2001; New Palgrave. Portrait: seminar deck.
+Sources: Oxford EPSILON Farr record; Eyler 2001.
 :::
 
-## Farr's elevation law {.smaller}
+## Farr's elevation law, and a statistician who changed his mind {.smaller}
 
 - In 38 London districts, cholera deaths **fell as height above the Thames rose**
-- This fitted the miasma idea: foul air collects in low ground
-- Later reanalysis: water supply was also strongly linked, perhaps more than elevation
+- This fitted miasma: foul air collects in low ground. Later reanalysis: water supply was also strongly linked
+- After the **1866 East London outbreak**, traced to the Old Ford reservoir, Farr accepted that water carried cholera (the change was gradual)
 
 ::: {.callout-warning appearance="simple"}
-The data were right. The **explanation** was wrong. Low ground was also where the dirtiest water was served.
+The data were right. The **explanation** was wrong. Low ground was also where the dirtiest water was served. Good science updates when data demand it.
 :::
 
 ::: aside
-Sources: Registrar-General 1852; Bingham et al. 2004, Public Health; Eyler 2001.
+Sources: Registrar-General 1852; Bingham et al. 2004; Eyler 2001.
 :::
-
-## A statistician changes his mind {.smaller}
-
-- In the 1850s Farr was the recognised authority. Snow was the outsider
-- After the **1866 East London outbreak**, which Farr traced to the Old Ford reservoir, he accepted that water carried cholera
-- Counting exposed the pattern. Then new data changed the explanation
-
-::: {.callout-tip appearance="simple"}
-Good science updates when data demand it.
-:::
-
-::: aside
-Source: Eyler 2001, Soz Praventivmed (abstract); Wikipedia, William Farr (secondary).
-:::
-
 
 ## John Snow {.smaller}
 
@@ -234,38 +249,24 @@ Source: Snow 1855. Portrait: seminar deck.
 ::::
 
 ::: aside
-Image: John Snow, 1855 (public domain). Source: Snow 1855; Frerichs, UCLA Snow site.
+Image: John Snow, 1855 (public domain). Source: Snow 1855.
 :::
 
-## Two odd-one-out groups {.smaller}
+## Two odd-one-out groups, and a widow in Hampstead {.smaller}
 
 :::: {.columns}
-::: {.column width="45%"}
-![Soho map, 1854: workhouse, Broad Street pump and brewery](images/L3_new/soho_map_crop.jpg){height="400"}
+::: {.column width="42%"}
+![Soho map, 1854: workhouse, pump and brewery](images/L3_new/soho_map_crop.jpg){height="380"}
 :::
-::: {.column width="55%"}
+::: {.column width="58%"}
 - **Poland Street workhouse:** surrounded by deaths, but only 5 of 535 inmates died. It had its own well
-- **Broad Street brewery:** about 70 workmen, none seriously ill. They drank malt liquor, "not water at all", and had a deep well on site
+- **Broad Street brewery:** about 70 workmen, none seriously ill. They drank malt liquor and had a deep well on site
+- **The widow in Hampstead:** a 59-year-old who liked the taste of Broad Street water. A cart brought her a bottle. She died on 2 September. A niece who drank some also died. No cholera in their neighbourhood
 :::
 ::::
 
 ::: aside
-Sources: Snow 1855. Image: Wellcome Collection L0003055 (CC BY 4.0).
-:::
-
-## The widow in Hampstead {.smaller}
-
-- A 59-year-old widow lived in Hampstead and had not been near Broad Street for months
-- She liked the taste of the Broad Street water. A cart brought her a large bottle on 31 August
-- She died on 2 September. A niece who drank some also died
-- No cholera in either neighbourhood
-
-::: {.callout-note appearance="simple"}
-Snow called this "perhaps the most conclusive of all". One case, one exposure, one place.
-:::
-
-::: aside
-Source: Snow 1855 (primary).
+Sources: Snow 1855. Map: Wellcome Collection L0003055 (CC BY 4.0).
 :::
 
 ## The "grand experiment" {.smaller}
@@ -295,26 +296,15 @@ Source: Snow 1855, Table IX. Over the first four weeks the ratio was 71 vs 5 (14
 . . .
 
 ::: {.callout-important appearance="simple"}
-Attacks were already falling before the handle came off, and many residents had fled. Snow himself wrote that it was "impossible to decide" whether the well was still dangerous. The handle was a sensible precaution and a symbol, not proof.
+Attacks were already falling before the handle came off, and many residents had fled. Snow wrote that it was "impossible to decide" whether the well was still dangerous. The handle was a sensible precaution and a symbol, not proof.
 :::
 
 ::: aside
-Source: Snow 1855 (primary); Brody et al. 2000, Lancet.
+Source: Snow 1855; Brody et al. 2000, Lancet.
+
+::: notes
+The curate Henry Whitehead's house-to-house enquiry later traced the likely first case to an infant at 40 Broad Street (sources differ on the date it was linked).
 :::
-
-## The curate and the baby {.smaller}
-
-- The Rev. Henry Whitehead, a local curate, began as a sceptic and became Snow's ally
-- His house-to-house enquiry traced the likely first case to **Frances Lewis**, an infant at 40 Broad Street, ill from about 28 August, died 2 September
-- Her soiled napkins were washed and the water drained near the well. Brickwork later found decayed
-- Linked by spring 1855 (sources differ on the exact date)
-
-::: {.callout-note appearance="simple"}
-Local knowledge plus a systematic enquiry found what the map alone could not.
-:::
-
-::: aside
-Sources: UCLA Snow site (Frerichs); Cumbrian Lives; Cholera and the Thames (secondary).
 :::
 
 ## What the map did and did not do {.smaller}
@@ -328,7 +318,6 @@ Sources: UCLA Snow site (Frerichs); Cumbrian Lives; Cholera and the Thames (seco
 Sources: Brody et al. 2000; Paneth et al. 1998; Koch 2014 (Int J Epidemiol).
 :::
 
-
 ## Lemuel Shattuck: a blueprint, 1850 {.smaller}
 
 :::: {.columns}
@@ -339,14 +328,36 @@ Sources: Brody et al. 2000; Paneth et al. 1998; Koch 2014 (Int J Epidemiol).
 ![](images/Lemuel_Shattuck1.jpg){height="320"}
 :::
 ::: {.column width="40%"}
-- *Report of the Sanitary Commission of Massachusetts*, 1850
+- *Report of the Sanitary Commission of Massachusetts*, 1850. Shattuck was one of three commissioners
 - About 50 recommendations: state and local health boards, vital statistics, school health, nurse training
-- Massachusetts created a State Board of Health only in **1869**
+- Massachusetts created a State Board of Health in **1869**
 :::
 ::::
 
 ::: aside
 Sources: Wellcome catalogue; Public Health Museum catalogue (the "about 50" count is from secondary summaries).
+:::
+
+## Cholera was an Indian disease first {.smaller}
+
+:::: {.columns}
+::: {.column width="60%"}
+- **August 1817:** cholera broke out at **Jessore, Bengal**. It reached the Governor-General's army in November 1817 and Bombay in 1818. This began the first of the great cholera pandemics (about 1817 to 1824)
+- Army movements, trade and rivers carried it. Later in the century, pilgrim fairs such as Hardwar were linked to outbreaks
+- European doctors in India wrote the first detailed reports. Cholera came to London in 1831
+- Snow's 1854 argument rested on a disease whose home was the Ganges delta
+
+::: {.callout-note appearance="simple"}
+India is not only a place where the history was applied. It is part of where the history began.
+:::
+:::
+::: {.column width="40%"}
+![Inoculating the 3rd Gurkhas against cholera, 1893](images/L3_new/cholera_inoculation_gurkhas_1893.jpg){height="260"}
+:::
+::::
+
+::: aside
+Sources: Jessore report 1817 (PMC5606743); Jameson 1820. Image: Wellcome L0012301 (CC BY).
 :::
 
 ## The germ theory handoff {.smaller}
@@ -360,31 +371,31 @@ Sources: Wellcome catalogue; Public Health Museum catalogue (the "about 50" coun
 :::
 ::: {.column width="40%"}
 - **1854:** Pacini described the comma-shaped cholera bacillus in Florence
-- **1883 to 1884:** Koch isolated it in pure culture (Egypt, then Calcutta)
+- **1883 to 1884:** Koch's team went to Egypt, then **Calcutta**, where he identified *Vibrio cholerae* in early 1884
 - Chadwick and Snow acted **before** the cause was proven. The microbes explained why it worked
 :::
 ::::
 
 ::: aside
-Sources: Lippi and Gotuzzo 2014; Wikipedia, Filippo Pacini (secondary). Images: Fechner; Nadar (public domain).
+Sources: Robert Koch Institute history page; Lippi and Gotuzzo 2014. Images: Fechner; Nadar (public domain).
 :::
 
 ## Semmelweis: handwashing, 1847 {.smaller}
 
-- Vienna General Hospital. Women delivered by **doctors and students** died of childbed fever far more often than women delivered by **midwives** (roughly 10% against 4%)
-- The doctors also did autopsies. Semmelweis ordered handwashing in chlorinated lime in **May 1847**. Deaths fell sharply
+- Vienna General Hospital. Women delivered by **doctors and students** died of childbed fever far more often than women delivered by **midwives**. In 1846: about 11% against about 3%
+- The doctors also did autopsies. Handwashing in chlorinated lime began in **May 1847**. In the doctors' clinic, deaths fell from about 18% in April to about 2% in June
 - He published in 1861. Colleagues rejected the idea. He died in an asylum in 1865
 - The lesson: a **right result with no mechanism** is easy to dismiss. Germ theory came later
 
 ::: aside
-Sources: Semmelweis 1861; Best and Neuhauser 2004, Qual Saf Health Care. Exact mortality figures need checking against the primary tables.
+Source: Semmelweis 1861 (via later summaries); Best and Neuhauser 2004.
 :::
 
 ## Lister: antisepsis {.smaller}
 
 - **Joseph Lister**, surgeon in Glasgow. Wounds often turned septic and many surgical patients died
 - He read Pasteur's work on microbes and used **carbolic acid** on wounds, dressings and instruments (first case 1865; published in the Lancet 1867)
-- Wound infection fell. Pasteur gave the mechanism; Lister gave the practice
+- Pasteur gave the mechanism; Lister gave the practice
 - Public health link: **infection control** in hospitals starts here
 
 ::: aside
@@ -393,197 +404,181 @@ Sources: Lister 1867, Lancet; Pitt and Aubin 2012, J Med Biogr.
 
 ## Florence Nightingale: data that persuaded {.smaller}
 
-- **Crimean War, 1854 to 1856.** At the Scutari hospital the death rate was about **42%** in February 1855. It fell to about **2%** by June, after a Sanitary Commission fixed drains and ventilation
-- She was a statistician as well as a nurse. Her **polar-area diagram** (1858) showed that most deaths were from disease, not wounds
-- First woman Fellow of the Royal Statistical Society (1858). *Notes on Nursing* (1859). She later pressed for sanitary reform of the army in India
-- The lesson: **a good picture moves officials** who will not read tables
+:::: {.columns}
+::: {.column width="58%"}
+- **Crimean War, 1854 to 1856.** At Scutari and Koulali, **42.7% of cases treated died in February 1855**. Deaths fell after a Sanitary Commission (March 1855) cleaned sewers and improved ventilation
+- She was a statistician as well as a nurse. Her **polar-area diagram** (1858) showed most deaths were from disease, not wounds
+- **India:** from 1859 she worked on the Royal Commission on the sanitary state of the army in India
+:::
+::: {.column width="42%"}
+![Her polar-area diagram, 1858](images/L3_new/nightingale_polar_area.jpg){width="100%"}
+:::
+::::
 
 ::: aside
-Sources: Nightingale 1858, *Notes on matters affecting the health ... of the British army*; Gill and Gill 2005, J R Soc Med. Figures are her own and are debated.
+Sources: Nightingale 1858 (public domain); McDonald, Collected Works; Gill and Gill 2005.
 :::
 
 ## Ross and malaria: Secunderabad, 1897 {.smaller}
 
-- **Ronald Ross**, Indian Medical Service. On **20 August 1897**, in Secunderabad (now Hyderabad), he found malaria parasites in the stomach of a mosquito
+:::: {.columns}
+::: {.column width="68%"}
+- **Ronald Ross**, Indian Medical Service. On **20 August 1897**, in Secunderabad (now Hyderabad), he found malaria parasites (oocysts) in the stomach of a mosquito that had fed on a patient
 - Nobel Prize in Physiology or Medicine, **1902**
 - In 1911 he wrote the first **mathematical model** of malaria. In 1927 Kermack and McKendrick published the SIR model that epidemic models still use
 - Public health link: **vector control** (drain, oil, net). Cause found, then control by design
-
-::: aside
-Sources: Nobel Prize site, Ross biography; Smith, Ross and the 1911 model, Malar J 2012 [verify citation]. The institute is at Begumpet, Hyderabad.
 :::
-
-## Smallpox: acting before the mechanism {.smaller}
-
-:::: {.columns}
-::: {.column width="50%"}
-![Gillray, "The Cow-Pock" (1802)](images/L3_new/gillray_cow_pock_1802.jpg){height="320"}
-:::
-::: {.column width="50%"}
-- **1796:** Jenner inoculated 8-year-old James Phipps with cowpox, then challenged him with smallpox. He stayed well
-- WHO Intensified Programme began **1967**
-- India's last case: May **1975**, Assam. India certified free in April **1977**. WHO declared eradication in **1980**
+::: {.column width="32%"}
+![Ronald Ross](images/L3_new/ross.jpg){height="330"}
 :::
 ::::
 
 ::: aside
-Sources: WHO; University of Michigan exhibit; NCERT 2013. Image: Gillray, Library of Congress (public domain).
+Sources: CDC; Nobel Prize site; Kermack and McKendrick 1927. Portrait: Wellcome (CC BY 4.0).
 :::
 
-## Two documents that shaped primary care {.smaller}
+## Question
+
+Which has saved more lives since 1900: **medicines**, or **clean water, food, vaccines and better living conditions**?
+
+. . .
+
+::: {.callout-tip appearance="simple"}
+McKeown argued in 1962 that much of the fall in infectious death rates came **before** effective drugs. Szreter replied that public health action (water, sewers, housing) mattered more than McKeown allowed. Keep both views in mind through the next part.
+:::
+
+::: notes
+Part E begins, about 10 min. Move fast. Each slide is one idea plus one Indian example.
+:::
+
+## Science, drugs and the new epidemiology {.smaller}
 
 :::: {.columns}
-::: {.column width="45%"}
-![Alma-Ata conference, 1978](images/L3_new/alma_ata_conference_1978.jpg){width="100%"}
+::: {.column width="64%"}
+- **Flexner, 1910:** a review of 147 US and 7 Canadian medical schools made medicine laboratory-based. Gain: better training. Cost, said critics: attention narrowed to the individual patient
+- **Penicillin:** Fleming noticed the effect in 1928. First treated patient, Oxford, February 1941. Resistance soon followed
+- **Epidemiology grows up:** Framingham Heart Study (1948). Doll and Hill, case-control (1950) and British doctors cohort (1954). Hill's viewpoints for cause (1965)
+- Method change: from **outbreaks of infection** to **chronic disease in populations**
 :::
-::: {.column width="55%"}
-- **Bhore Committee** (set up 1943, reported **1946**): integrate preventive and curative care; build primary health centres
-- **Alma-Ata Declaration** (12 September **1978**): "Health for All" by 2000 through primary health care. 134 countries
-- Rural medical schemes existed before Bhore, so "Bhore invented rural health" is too simple
+::: {.column width="36%"}
+![Fleming](images/L3_new/fleming.jpg){height="190"}
+![Bradford Hill](images/L3_new/bradford_hill.jpg){height="190"}
 :::
 ::::
 
 ::: aside
-Sources: Handa 2024, Cureus; PAHO and WHO Alma-Ata pages; Pandya 2017. Image: Wikimedia Commons (CC BY-SA 3.0; author to be confirmed).
+Sources: Flexner 1910; Fleming 1929; Doll and Hill 1950, 1954. Portraits: Wellcome L0000655, L0027006 (CC BY 4.0).
+:::
+
+## 1948 to 1986: WHO, primary care and promotion {.smaller}
+
+- **WHO** constitution in force **7 April 1948**. Health: "a state of complete physical, mental and social well-being and not merely the absence of disease or infirmity". **NHS** (England and Wales) began **5 July 1948**
+- **Alma-Ata, 6 to 12 September 1978:** about 134 countries. **Primary health care** and **Health for All by 2000**
+- **Ottawa Charter, 21 November 1986:** health promotion. Build healthy public policy, create supportive environments, strengthen community action, develop personal skills, reorient health services
+
+::: aside
+Sources: WHO Constitution; PAHO and NLM on Alma-Ata; WHO Ottawa Charter 1986.
+:::
+
+## Determinants and India's double burden {.smaller}
+
+- **Omran, 1971:** populations move from pestilence and famine, to receding pandemics, to degenerative and man-made disease
+- **India (Lancet 2017, ICMR):** share of total disease burden (DALYs) from non-communicable diseases rose from **30% in 1990 to 55% in 2016**. Infections, maternal, newborn and nutritional causes fell from 61% to 33%. States differ widely
+- **Determinants:** Black Report (UK, 1980), Whitehall studies, WHO Commission 2008. Health gaps follow power, money and resources
+
+::: {.callout-tip appearance="simple"}
+Two women in the same district have the same illness. One recovers, one dies. Name three reasons that have nothing to do with the drug.
+:::
+
+::: aside
+Sources: Omran 1971; India State-Level Disease Burden Initiative, Lancet 2017; WHO CSDH 2008.
+:::
+
+## India: from plague to the Bhore Committee {.smaller}
+
+:::: {.columns}
+::: {.column width="70%"}
+- **Autumn 1896:** plague reached Bombay. **Haffkine** tried his vaccine on himself in January 1897. The **Epidemic Diseases Act** (4 February 1897) gave the state wide powers
+- **2020:** the Centre advised States on 11 March to use the same Act for COVID-19. An amendment Act (September 2020, in force from April 2020) protected health workers
+- **Bhore Committee** (appointed 1943, reported **1946**): join preventive and curative care. Short term: 1 primary health centre for 40,000 people. Long term: a 75-bed primary unit for 10,000 to 20,000
+- **2 October 1952:** primary health centres began in the Community Development Programme
+:::
+::: {.column width="30%"}
+![Waldemar Haffkine](images/L3_new/haffkine.jpg){height="330"}
+:::
+::::
+
+::: aside
+Sources: Haffkine Institute; PRS India; Bhore report summaries. Portrait: Wellcome M0010975 (CC BY 4.0).
+:::
+
+## India: smallpox and polio {.smaller}
+
+:::: {.columns}
+::: {.column width="64%"}
+- **Smallpox:** India's last case was in **late May 1975** (Karimganj, Assam). India was confirmed free in **April 1977**. The world was certified free in 1979, and the World Health Assembly declared it on 8 May 1980
+- **Polio:** Pulse Polio, national rounds from **1995** (Delhi pilot 1994). Last wild case **13 January 2011** (Howrah, West Bengal). WHO certified the South-East Asia Region polio-free on **27 March 2014**
+- Same pattern both times: **simple tool, delivered at scale, with surveillance** and house-to-house workers
+:::
+::: {.column width="36%"}
+![Pulse Polio camp, New Delhi, 2009](images/L3_new/pulse_polio_delhi_2009.jpg){height="300"}
+:::
+::::
+
+::: aside
+Sources: NCERT 2013; WHO 2014, 2019. Image: MoHFW/PIB (GODL-India).
+:::
+
+## India: building the system {.smaller}
+
+:::: {.columns}
+::: {.column width="64%"}
+- **2004:** Integrated Disease Surveillance Programme: lab-linked outbreak detection (Snow and Farr's work as a national system)
+- **2005:** National Rural Health Mission (12 April), later the National Health Mission
+- **2018:** Ayushman Bharat: first Health and Wellness Centre (14 April), and the insurance scheme PM-JAY (23 September)
+- **Research ethics:** Nuremberg Code (1947) and Tuskegee (1932 to 1972) led to Helsinki (1964) and Belmont (1978 to 79). In India, ICMR guidelines came in **1980**, with revisions in 2000, 2006 and **2017**
+:::
+::: {.column width="36%"}
+![Primary Health Centre, Addakal, Telangana](images/L3_new/phc_addakal_telangana.jpg){height="190"}
+:::
+::::
+
+::: aside
+Sources: IDSP; PIB; ICMR 2017. Image: K. Chandrakanth, CC BY-SA 4.0.
+:::
+
+## COVID-19 and antimicrobial resistance {.smaller}
+
+:::: {.columns}
+::: {.column width="66%"}
+- **30 January 2020:** WHO declared a public health emergency. **11 March:** WHO called it a pandemic. India's first case: Kerala, 30 January. Vaccination began **16 January 2021**
+- **Deaths are debated.** WHO estimates **14.9 million excess deaths** worldwide in 2020 to 2021. For India: **4.74 million** (range 3.31 to 6.45), against **0.48 million** officially reported. India disputes the method
+- **Resistance:** in 2019, **1.27 million** deaths were caused by drug-resistant bacteria (4.95 million associated). India's national action plan: 2017; a second plan in 2025
+- Old tools returned: **surveillance, testing, isolation, and the 1897 Act**
+:::
+::: {.column width="34%"}
+![Vaccination launch, AIIMS New Delhi, 16 Jan 2021](images/L3_new/covid_vaccination_aiims_2021.jpg){height="200"}
+:::
+::::
+
+::: aside
+Sources: WHO 2022; Msemburi 2023; Murray 2022. Image: MoHFW/PIB (GODL-India).
 :::
 
 ## Recap {.smaller}
 
 ![](images/timeline_L0.svg){fig-align="center" width="100%"}
 
-- **Cities and cholera** made disease a social problem
-- **Chadwick** built the sanitary idea. **Farr** counted. **Snow** compared. **Shattuck** wrote the blueprint
-- **Germ theory** explained afterwards why the actions worked
-- **Semmelweis, Lister, Nightingale and Ross:** hands, wounds, wards and mosquitoes. Practice and data moved ahead of theory, then theory caught up
-- Smallpox, Bhore and Alma-Ata: public health as a state goal
-
-## Quiz: question 1 of 8
-
-Chadwick's 1842 report mainly argued for:
-
-a) vaccination
-
-b) sanitary reform (water, drains, waste)
-
-c) hospital building
-
-d) quarantine
-
-## Quiz: question 2 of 8
-
-William Farr is best known for:
-
-a) the pump handle
-
-b) systematic collection and analysis of vital statistics
-
-c) germ theory
-
-d) the microscope
-
-## Quiz: question 3 of 8
-
-Snow's key evidence in 1854 was:
-
-a) the smell of the air
-
-b) cases clustered around one pump, plus a comparison of water supplies
-
-c) laboratory culture of the cholera bacillus
-
-d) autopsy findings
-
-## Quiz: question 4 of 8
-
-Chadwick and Snow both acted before the cause was proven. This shows that:
-
-a) theory is useless
-
-b) effective action can come from observing patterns
-
-c) miasma was correct
-
-d) sanitation did not help
-
-## Quiz: question 5 of 8
-
-Shattuck's 1850 report recommended:
-
-a) a war on tuberculosis
-
-b) local health boards and vital statistics
-
-c) compulsory vaccination
-
-d) a national hospital service
-
-## Quiz: question 6 of 8
-
-Which later work identified the cause of cholera in pure culture?
-
-a) Hippocrates' humours
-
-b) Galen's anatomy
-
-c) Koch's isolation of the cholera bacillus (1883 to 1884)
-
-d) Graunt's tables
-
-## Quiz: question 7 of 8
-
-Semmelweis cut childbed fever deaths in Vienna in 1847 by:
-
-a) quarantine of the ward
-
-b) handwashing in chlorinated lime
-
-c) a new vaccine
-
-d) opening the windows
-
-## Quiz: question 8 of 8
-
-Florence Nightingale is also remembered in public health for:
-
-a) discovering the cholera bacillus
-
-b) the polar-area diagram showing deaths by cause
-
-c) the first smallpox vaccine
-
-d) the Public Health Act 1848
-
-## Quiz answers {.smaller}
-
-1. **b** sanitary reform
-2. **b** vital statistics
-3. **b** clustering around one pump, plus comparison of water supplies
-4. **b** effective action can come from observing patterns
-5. **b** local health boards and vital statistics
-6. **c** Koch's isolation of the cholera bacillus (Pacini had seen the organism in 1854)
-7. **b** handwashing in chlorinated lime
-8. **b** the polar-area diagram showing deaths by cause
+- **Cities and cholera** made disease a social problem. **Chadwick** built the sanitary idea. **Farr** counted. **Snow** compared. **Shattuck** wrote the blueprint
+- **Epidemiology** began as count, compare, act, before germs were known. **Germ theory** explained afterwards why it worked
+- **Semmelweis, Lister, Nightingale, Ross:** hands, wounds, wards and mosquitoes
+- **The twentieth century, and India:** drugs, WHO and primary care, determinants, then plague to polio, Ayushman Bharat and COVID-19
 
 ## Take-home
 
 - Public health began when people **counted, mapped, compared and acted** on whole populations
 - The method (count, compare, intervene) outlived the wrong theory (miasma)
 - Read the myths carefully: the pump handle did not clearly end the outbreak
-- Next (Lecture 4): the twentieth century and now: antibiotics, WHO, primary care, determinants, ethics, India, COVID-19
+- Medicine got more powerful, yet **health still follows the conditions of life**. Ask of any new tool: who gets it, and who is left out?
 
-## References (1 of 2) {.smaller}
-
-- Hanley J. Edwin Chadwick and the poverty of statistics. Med Hist. 2002;46(1):21-40
-- Snow J. On the mode of communication of cholera. 2nd ed. London: Churchill; 1855. gutenberg.org/ebooks/72894
-- Brody H, et al. Map-making and myth-making in Broad Street. Lancet. 2000;356(9223):64-8
-- Paneth N, et al. A rivalry of foulness. Am J Public Health. 1998;88(10):1545-53
-- Eyler JM. The changing assessments of John Snow's and William Farr's cholera studies. Soz Praventivmed. 2001;46(4):225-32
-
-## References (2 of 2) {.smaller}
-
-- Lippi D, Gotuzzo E. The greatest steps towards the discovery of Vibrio cholerae. Clin Microbiol Infect. 2014;20(3):191-5
-- Handa A, et al. Joseph William Bhore. Cureus. 2024;16(8):e67405
-- WHO. History of smallpox vaccination; Declaration of Alma-Ata (1978)
-- Best M, Neuhauser D. Ignaz Semmelweis and the birth of infection control. Qual Saf Health Care. 2004;13(3):233-4
-- Gill CJ, Gill GC. Nightingale in Scutari: her legacy reexamined. Clin Infect Dis. 2005;40(12):1799-805
-- Koch T. Nobody loves a critic: Edmund A Parkes and John Snow's cholera. Int J Epidemiol. 2013;42(6):1553-9
+# Thank You
